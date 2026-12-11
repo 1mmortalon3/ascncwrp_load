@@ -2,7 +2,7 @@ ASCENDANCY NETWORKS — REPUBLIC UPLINK
 Animated Garry's Mod loading screen
 
 INSTALL
-1. Extract this ZIP. Upload index.html, avatar-default.svg, profile.php AND the music/ folder (keeping their relative paths) to a
+1. Extract this ZIP. Upload index.html, ascendancy-logo.gif, avatar-default.svg, profile.php AND the music/ folder (keeping their relative paths) to a
    public web host, for example
    https://your-domain.example/loading/index.html (replace with your real URL).
    The image, styles, and JavaScript are embedded; the seven OGG files are separate.
@@ -23,7 +23,7 @@ bottom of the file. CONFIG contains the brand, operation name, rain toggle and
 rotating tips. The HTML above it contains headings and interface labels. The
 background is the original supplied image embedded as a JPEG data URL.
 The page streams the included local OGG files. Steam profile lookup uses Steam via your configured backend. No analytics.
-The emblem is Republic-inspired; the branding is editable.
+The animated Ascendancy Networks logo is stored in ascendancy-logo.gif; the branding is editable.
 
 PROGRESS
 The loading bar represents file synchronization, not overall game startup.
@@ -110,3 +110,5 @@ for the public endpoint if needed to protect your Steam API quota. CORS alone
 is not authentication. Hosting providers may log requests; avoid logging
 player IDs unnecessarily. Browser demo uses a clearly fictional player label.
 Live Steam lookups require your API key and deployed backend; not preconfigured.
+
+V9: Replaced the previous emblem with the original supplied animated Ascendancy Networks GIF, with responsive sizing. Upload both index.html and ascendancy-logo.gif when updating V8. No other features changed. Live GMod appearance remains to be checked.
