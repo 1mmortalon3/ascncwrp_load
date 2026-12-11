@@ -1,5 +1,5 @@
-ASCENDANCY NETWORKS — REPUBLIC UPLINK V13
-Garry's Mod loading screen — GitHub Pages / keyless Steam profiles
+ASCENDANCY NETWORKS
+Garry's Mod loading screen 
 
 INSTALL OR UPDATE
 1. Extract the ZIP. Upload the contents of ascncwrp_load-main/ to your existing
