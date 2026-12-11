@@ -79,10 +79,16 @@ h1 span{font-size:.44em;margin-bottom:8px}
 @media(max-width:1100px),(max-height:780px){.emblem{width:96px;height:96px}}
 @media(max-width:700px){.emblem{width:72px;height:72px}}
 @media(max-height:550px){.emblem{width:62px;height:62px}}
+
+/* V11: Player identification immediately above the server rules. */
+.rulescolumn{min-width:0}.rulescolumn .playercard{width:100%;max-width:350px;margin:0 0 10px;padding:7px 10px}.rulescolumn .playeravatar{width:46px;height:46px}.playerstatus{font:10px/1.4 Consolas,monospace;color:#8eafc1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.playerstatus:empty{display:none}
+@media(max-width:1100px),(max-height:780px){.rulescolumn .playercard{padding:5px 8px;margin-bottom:7px}.rulescolumn .playeravatar{width:34px;height:34px}.playerstatus{font-size:9px}}
+@media(max-height:550px){.rulescolumn .playercard{padding:3px 5px;margin-bottom:5px}.rulescolumn .playeravatar{width:26px;height:26px}.playerstatus{font-size:8px}}
+@media(max-height:480px){.hud>header{top:1vh}.emblem{width:40px;height:40px}.rulescolumn .playercard{margin-bottom:4px}.ruleslist{font-size:10px}.rulesbox{padding:4px 8px}}
 </style></head><body>
 <div class="scene" aria-hidden="true"><div class="photo"></div><canvas id="rain"></canvas><div class="flash"></div><div class="shade"></div><div class="scan"></div></div>
-<main class="hud"><header><div class="top"><div class="brand"><img class="emblem" alt="Ascendancy Networks animated logo" src="ascendancy-logo.gif"><div><div class="micro">Republic communications network</div><div class="brandname" id="brand">Ascendancy Networks</div><div class="micro">Grand Army of the Republic // HoloNet</div><div class="playercard" aria-label="Connecting Steam player"><img class="playeravatar" id="playeravatar" src="avatar-default.svg" alt="Steam profile avatar"><div class="playercopy"><div class="playercaption">Welcome, trooper</div><div class="playername" id="playername" aria-live="polite">Connecting player</div></div></div></div></div><div class="topright"><div class="channel"><span class="dot"></span>Secure uplink</div><div class="micro">Kamino relay / GAR-01</div><div class="micro demo" id="demo">Browser preview · simulated data</div><div class="musicbox" id="musicbox"><div class="musiccaption" id="musicstate">// Republic soundtrack</div><span class="musicname" id="musicname">Preparing playlist…</span><div class="musicbuttons"><button type="button" id="musicplay" aria-label="Play or pause music">Play</button><button type="button" id="musicnext" aria-label="Skip to next song">Next</button><button type="button" id="musicmute" aria-label="Mute or unmute music" aria-pressed="false">Mute</button></div></div></div></div><div class="rule"></div><div class="ticks"><span>01 // REPUBLIC COMMAND</span><span>AUTHORIZED PERSONNEL ONLY // 22 BBY</span></div></header>
-<section class="bottom"><div class="hero"><section class="intro rulesbox" aria-labelledby="rules-title"><h2 class="tag" id="rules-title">Server Rules</h2><ol class="ruleslist"><li>Respect all players and staff. No harassment or discrimination.</li><li>Stay in character and follow the chain of command.</li><li>No RDM, VDM, FailRP, metagaming or powergaming.</li><li>No cheating, exploiting, mic spam or intentional disruption.</li><li>Follow staff instructions and use proper radio etiquette.</li><li>No breaking the Brotherhood Code.</li><li>Have fun!</li></ol></section><div class="telemetry"><div class="micro">// Deployment manifest</div><div class="datum"><span class="label">Server</span><span class="value" id="server">Awaiting transmission</span></div><div class="datum"><span class="label">Destination</span><span class="value" id="map">Awaiting coordinates</span></div><div class="datum"><span class="label">Operation</span><span class="value" id="mode">Clone Wars Roleplay</span></div><div class="datum"><span class="label">Capacity</span><span class="value" id="slots">—</span></div></div></div>
+<main class="hud"><header><div class="top"><div class="brand"><img class="emblem" alt="Ascendancy Networks animated logo" src="ascendancy-logo.gif"><div><div class="micro">Republic communications network</div><div class="brandname" id="brand">Ascendancy Networks</div><div class="micro">Grand Army of the Republic // HoloNet</div></div></div><div class="topright"><div class="channel"><span class="dot"></span>Secure uplink</div><div class="micro">Kamino relay / GAR-01</div><div class="micro demo" id="demo">Browser preview · simulated data</div><div class="musicbox" id="musicbox"><div class="musiccaption" id="musicstate">// Republic soundtrack</div><span class="musicname" id="musicname">Preparing playlist…</span><div class="musicbuttons"><button type="button" id="musicplay" aria-label="Play or pause music">Play</button><button type="button" id="musicnext" aria-label="Skip to next song">Next</button><button type="button" id="musicmute" aria-label="Mute or unmute music" aria-pressed="false">Mute</button></div></div></div></div><div class="rule"></div><div class="ticks"><span>01 // REPUBLIC COMMAND</span><span>AUTHORIZED PERSONNEL ONLY // 22 BBY</span></div></header>
+<section class="bottom"><div class="hero"><div class="intro rulescolumn"><div class="playercard" aria-label="Connecting Steam player"><img class="playeravatar" id="playeravatar" src="avatar-default.svg" alt="Steam profile avatar"><div class="playercopy"><div class="playercaption">Welcome, trooper</div><div class="playername" id="playername" aria-live="polite">Connecting player</div><div class="playerstatus" id="playerstatus" aria-live="polite">Awaiting Steam connection</div></div></div><section class="rulesbox" aria-labelledby="rules-title"><h2 class="tag" id="rules-title">Server Rules</h2><ol class="ruleslist"><li>Respect all players and staff. No harassment or discrimination.</li><li>Stay in character and follow the chain of command.</li><li>No RDM, VDM, FailRP, metagaming or powergaming.</li><li>No cheating, exploiting, mic spam or intentional disruption.</li><li>Follow staff instructions and use proper radio etiquette.</li><li>No breaking the Brotherhood Code.</li><li>Have fun!</li></ol></section></div><div class="telemetry"><div class="micro">// Deployment manifest</div><div class="datum"><span class="label">Server</span><span class="value" id="server">Awaiting transmission</span></div><div class="datum"><span class="label">Destination</span><span class="value" id="map">Awaiting coordinates</span></div><div class="datum"><span class="label">Operation</span><span class="value" id="mode">Clone Wars Roleplay</span></div><div class="datum"><span class="label">Capacity</span><span class="value" id="slots">—</span></div></div></div>
 <div class="panel"><div class="statusline"><div class="statuswrap"><div class="statuslabel">// CONNECTION TELEMETRY</div><div class="status" id="status" aria-live="polite">Establishing Republic uplink…</div></div><div class="count"><div class="percent" id="percent">—</div><div class="micro">Files synced</div></div></div><div class="track wait" id="track" role="progressbar" aria-label="File synchronization"><div class="fill" id="fill"></div></div><div class="detail"><span id="file">Awaiting server response…</span><span id="files">Waiting for file manifest</span></div></div><footer class="footer"><span id="tip">Maintain formation. Follow your chain of command.</span><span>GAR // HoloNet terminal 07 &nbsp;•&nbsp; Roleplay transmission</span></footer></section></main>
 <audio id="soundtrack" preload="none" aria-hidden="true"></audio>
 <script>
@@ -113,32 +119,47 @@ var MUSIC_CONFIG={enabled:true,shuffle:true,volume:0.25,tracks:[{"title": "Star 
 })();
 </script>
 <script>
-/* STEAM PROFILE SETTINGS: for static hosting, replace profile.php with your deployed HTTPS worker URL. */
-var STEAM_PROFILE_ENDPOINT='profile.php';
+/* V12 STEAM PROFILE SETTINGS: keyless public profile lookup. No API key. */
+var STEAM_PROFILE_CONFIG={enabled:true,proxy:'https://proxy.cors.dev/?url=',timeout:9000};
 (function(){'use strict';
- var avatar=document.getElementById('playeravatar'),name=document.getElementById('playername');
- var activeId='',request=null,revision=0;
- var placeholder='avatar-default.svg';
- function reset(label){name.textContent=label;name.title=label;avatar.src=placeholder;}
- avatar.onerror=function(){if(avatar.getAttribute('src')!==placeholder)avatar.src=placeholder;};
- function displayName(value,id){if(typeof value!=='string')return '';value=value.trim();if(!value||value.indexOf(id)!==-1||/^STEAM_\d+:\d+:\d+$/i.test(value)||/^\[U:1:\d+\]$/.test(value))return '';return value.slice(0,128);}
+ var avatar=document.getElementById('playeravatar'),name=document.getElementById('playername'),status=document.getElementById('playerstatus');
+ var activeId='',request=null,revision=0,phase='idle',placeholder='avatar-default.svg';
+ function setStatus(value){status.textContent=value;status.title=value;}
+ function reset(label,message){name.textContent=label;name.title=label;avatar.src=placeholder;setStatus(message);}
+ avatar.onerror=function(){if(avatar.getAttribute('src')!==placeholder){avatar.src=placeholder;setStatus('Steam name found · avatar unavailable');}};
+ function valid(id){return typeof id==='string'&&/^[0-9]{17}$/.test(id)&&id>='76561197960265728'&&id<='76561202255233023';}
+ function queryId(){var match=location.search.match(/(?:[?&])(?:steamid|steamid64)=([0-9]{17})(?:&|$)/i);return match&&valid(match[1])?match[1]:'';}
+ function displayName(value,id){if(typeof value!=='string')return '';value=value.trim();if(!value||value.indexOf(id)!==-1||/\b7656119\d{10}\b/.test(value)||/\b7656120\d{10}\b/.test(value)||/STEAM_\d+:\d+:\d+/i.test(value)||/\[U:1:\d+\]/.test(value))return '';return value.slice(0,128);}
+ function safeAvatar(value){if(typeof value!=='string')return '';value=value.trim().replace(/^http:\/\//i,'https://');return /^https:\/\/(?:avatars\.steamstatic\.com|avatars\.(?:akamai|fastly|cloudflare)\.steamstatic\.com|(?:cdn\.)?akamai\.steamstatic\.com|steamcdn-a\.akamaihd\.net|cdn\.fastly\.steamstatic\.com)\/[a-zA-Z0-9_./%-]+(?:\?[^\s#]*)?$/i.test(value)?value:'';}
+ function field(root,tag){var list=root.getElementsByTagName(tag);return list.length?list[0].textContent:'';}
+ function parse(body,id){
+  if(typeof body!=='string'||!body||body.length>600000||/<!DOCTYPE|<!ENTITY/i.test(body))return null;
+  var xml=new DOMParser().parseFromString(body,'application/xml'),root=xml.documentElement;
+  if(!root||root.nodeName!=='profile'||xml.getElementsByTagName('parsererror').length||field(root,'steamID64').trim()!==id)return null;
+  var label=displayName(field(root,'steamID'),id);if(!label)return null;
+  return {name:label,avatar:safeAvatar(field(root,'avatarFull'))||safeAvatar(field(root,'avatarMedium'))||safeAvatar(field(root,'avatarIcon'))};
+ }
  function load(id){
-  // Keep SteamID64 as a string; JavaScript numbers cannot represent it precisely.
-  if(typeof id!=='string'||(!/^[0-9]{17}$/.test(id)||id<'76561197960265728'||id>'76561202255233023')||id===activeId)return;
-  activeId=id;var token=++revision;if(request)request.abort();reset('Retrieving Steam profile…');
-  if(!STEAM_PROFILE_ENDPOINT){reset('Connecting player');return;}
+  if(!valid(id))id=queryId();
+  if(!valid(id)){if(!activeId)reset('Republic Trooper','Steam profile not available yet');return;}
+  if(id===activeId)return;
+  activeId=id;var token=++revision;phase='loading';if(request)request.abort();reset('Republic Trooper','Retrieving Steam profile…');
+  function fail(message){if(token!==revision)return;phase='failed';reset('Republic Trooper',message);}
+  if(!STEAM_PROFILE_CONFIG.enabled||!STEAM_PROFILE_CONFIG.proxy){fail('Steam profile lookup disabled');return;}
+  var target='https://steamcommunity.com/profiles/'+id+'/?xml=1';
   var xhr=new XMLHttpRequest();request=xhr;
-  function fail(){if(token===revision)reset('Connecting player');}
-  xhr.onload=function(){if(token!==revision)return;if(xhr.status!==200){fail();return;}try{
-   var data=JSON.parse(xhr.responseText),label=displayName(data.name,id);if(!label){fail();return;}
-   name.textContent=label;name.title=label;
-   if(typeof data.avatar==='string'&&/^https:\/\/(?:avatars\.steamstatic\.com|avatars\.akamai\.steamstatic\.com|avatars\.fastly\.steamstatic\.com|avatars\.cloudflare\.steamstatic\.com|steamcdn-a\.akamaihd\.net|cdn\.akamai\.steamstatic\.com)\//i.test(data.avatar))avatar.src=data.avatar;
-  }catch(e){fail();}};
-  xhr.onerror=fail;xhr.ontimeout=fail;
-  try{xhr.open('GET',STEAM_PROFILE_ENDPOINT+(STEAM_PROFILE_ENDPOINT.indexOf('?')===-1?'?':'&')+'steamid='+encodeURIComponent(id),true);xhr.timeout=8000;xhr.send();}catch(e){fail();}
+  xhr.onload=function(){if(token!==revision)return;if(xhr.status!==200){fail('Steam profile unavailable');return;}
+   try{var data=parse(xhr.responseText,id);if(!data){fail('Steam profile unavailable');return;}
+    phase='done';name.textContent=data.name;name.title=data.name;setStatus('Steam profile connected');
+    if(data.avatar)avatar.src=data.avatar;else setStatus('Steam name found · avatar unavailable');
+   }catch(e){fail('Steam profile unavailable');}
+  };
+  xhr.onerror=xhr.ontimeout=function(){fail('Steam profile service unavailable');};
+  try{xhr.open('GET',STEAM_PROFILE_CONFIG.proxy+encodeURIComponent(target),true);xhr.withCredentials=false;xhr.timeout=STEAM_PROFILE_CONFIG.timeout;xhr.send();}catch(e){fail('Steam profile service unavailable');}
  }
  window.RepublicProfile={load:load};
- if(location.protocol==='file:'||/(?:\?|&)demo=1(?:&|$)/.test(location.search))reset('Example Steam Player');
+ var initialId=queryId();if(initialId)load(initialId);else if(location.protocol==='file:'||/(?:\?|&)demo=1(?:&|$)/.test(location.search))reset('Example Steam Player','Browser preview · simulated profile');
+ else reset('Republic Trooper','Awaiting Steam connection');
 })();
 </script>
 <script>
