@@ -1,10 +1,10 @@
-ASCENDANCY NETWORKS — REPUBLIC UPLINK V12
+ASCENDANCY NETWORKS — REPUBLIC UPLINK V13
 Garry's Mod loading screen — GitHub Pages / keyless Steam profiles
 
 INSTALL OR UPDATE
 1. Extract the ZIP. Upload the contents of ascncwrp_load-main/ to your existing
    GitHub Pages publishing folder. Keep the music/ folder and logo beside
-   index.html. If updating V11, only index.html and avatar-default.svg changed.
+   index.html. If updating V12, only index.html needs replacement.
    Old profile.php and static-hosting/worker.mjs can be deleted; they are unused.
 2. Keep your existing GitHub Pages URL. In garrysmod/cfg/autoexec.cfg, set
    sv_loadingurl to the actual URL with ?steamid=%s (or &steamid=%s if the URL
@@ -39,13 +39,13 @@ also supplied). To test the live lookup, open your published page with
 verify GameDetails and the loading URL. A proxy failure is not an API key issue.
 
 OTHER FEATURES
-All V11 rules, layout, transparent animated logo, background, loading progress,
+All V12 rules, layout, transparent animated logo, background, loading progress,
 and seven OGG tracks are retained. Default volume is 25% of the in-game music
-setting when supplied. Browser autoplay rules may require clicking Play.
+setting when supplied. Music plays automatically where autoplay is allowed; player controls have been removed. If autoplay is blocked, music may not play.
 Edit MUSIC_CONFIG and CONFIG in index.html to customize. Use music you have
 permission to distribute publicly. File progress is not overall game startup.
 Official GMod docs: https://wiki.facepunch.com/gmod/Loading_URL
 
 TEST STATUS
-ZIP and JavaScript checks and simulated profile browser tests are local only.
+V13 ZIP, JavaScript and simulated music playback checks are local only. V12 profile logic is unchanged.
 Live Steam/proxy network requests and actual GMod behavior are not verified.
